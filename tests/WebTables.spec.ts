@@ -12,13 +12,7 @@ test("WebTable learn", async ({ page }) => {
     console.log(frank)
 
     //franks due amount
-
-    
-
-
-
     let name: string[] = []
-
     for (let i = 1; i <= 4; i++) {
         let uNameLocator: Locator = page.locator("(//table[@id='table1']//tr//td[2])[" + i + "]")
         let nme = await getData(uNameLocator)
