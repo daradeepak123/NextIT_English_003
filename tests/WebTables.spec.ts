@@ -30,8 +30,5 @@ test("WebTable learn", async ({ page }) => {
     let frankAmount = await getData(userLnameDue)
     console.log(name[i]+" need to pay -> "+ frankAmount)
     }
-
-
-
 }
 )
