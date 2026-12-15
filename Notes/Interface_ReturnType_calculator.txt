@@ -1,0 +1,107 @@
+
+
+Agenda
+	1. Interface and object (Learn it personally)
+	2. Return type of a function
+	3. calculator as an example
+
+
+
+strinf number Boolean
+
+interface Student{
+	name:string
+	phone:number
+	isActive:boolean
+}
+
+let stu1:Student ={
+	name:"Student1"
+	Phone:9999999999,
+	isactive:true
+}
+
+
+let abc:string = "hello"
+
+console.log(abc)
+
+login validation
+	
+	1. positive
+		correct uname
+		c 	pwd
+	2. negative 
+		in 	uname
+		c	pwd
+		
+class ABC
+{
+
+}	
+		
+interface Login{
+	uname:string
+	pwd:String
+}
+
+let positiveLogin:Login ={
+	uname:"ABC",
+	pwd:"XYZ"
+}
+
+
+
+console.log(positive.uname)
+
+
+ Return type of a function
+
+xyz.ts
+let str:string="some random data"
+
+function abc()
+{
+
+	let aa:number=100
+
+
+}
+
+console.log(str)
+console.log(aa)
+
+function xyz()
+{
+
+}
+
+
+function add(num:number,num1:number):number
+{
+	let a:number=num
+	let b:number=num1
+	let c:number=a+b
+	return c
+}
+
+let result:number=add(100,100)
+
+console.log(result)
+
+
+
+Assignment
+	1. Create multiple testData set for login using interface
+	2. object (Learn it personally)
+	3. create calculator 
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,81 @@
+
+
+Agenda
+	1. text box
+	2. text on the page
+	3. button
+	4. validation
+
+
+
+
+
+    
+    let flag = await hding.isVisible()
+    let flag1 = await hding.isEnabled()
+
+    if (flag && flag1) {
+        let txt: string = await hding.innerText()
+        console.log(txt)
+    }
+    else {
+        console.log("Not able to see the text element ")
+    }
+
+    let emailEle: Locator = page.locator("//label[@for='email']")
+    flag = await emailEle.isVisible()
+    flag1 = await emailEle.isEnabled()
+
+    if (flag && flag1) {
+        let txt: string = await emailEle.innerText()
+        console.log(txt)
+    }
+    else {
+        console.log("Not able to see the text element ")
+    }
+
+
+
+add(a:number,b:number)
+{
+	console.log(a+b)
+}
+
+
+
+import { test, expect, Locator } from '@playwright/test';
+import { getData,sendDataTB } from '../src/Utils/UIUtils'
+
+
+test('Forgot password in hero app', async ({ page }) => {
+
+    await page.goto("https://the-internet.herokuapp.com/forgot_password")
+
+    let hding: Locator = page.locator("//h2")
+
+    let flag = await hding.isVisible()
+    let flag1 = await hding.isEnabled()
+
+    if (flag && flag1) {
+        let txt: string = await hding.innerText()
+        console.log(txt)
+    }
+    else {
+        console.log("Not able to see the text element ")
+    }
+
+    let emailEle: Locator = page.locator("//label[@for='email']")
+    getData(emailEle)
+
+    let emailTB: Locator = page.locator("//input[@id='email']")
+    sendDataTB(emailTB,"deepak@deepak.com")
+    // let flgTB: boolean = await emailTB.isVisible()
+    // let flgTB1: boolean = await emailTB.isEnabled()
+    // if (flgTB1 && flgTB) {
+    //     await emailTB.fill("deepak@deepak.com")
+    // }
+    await page.pause()
+
+})
+
+

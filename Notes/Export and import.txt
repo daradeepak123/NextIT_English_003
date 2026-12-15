@@ -1,0 +1,131 @@
+
+
+Agenda
+	1. export 
+	2. import
+	3. datatype and variable
+
+
+
+vari + able
+ What i have with me
+ storing something
+ container 
+
+
+variable nothing but container 
+	store the data
+	you can modify the data
+
+
+
+bottle  1ltr
+	consumed 500
+
+	500ml
+
+	250ml
+
+	750ml
+
+
+
+bottle 
+	petrol 
+
+
+datatypes 
+	bottle:water=1ltr of petrol
+
+
+Types of variables
+	let
+	const
+	var
+
+
+	types of datatypes
+
+	primitively
+		pre defined
+		number
+		string
+		boolean
+
+	user defined  
+		defined by user
+		Object
+		class
+		interface 
+		Arrays
+
+
+				let abc:number=100
+
+
+
+
+
+Market
+	Deepak's shop
+	export Mangoes
+	Apple
+	
+	Ram's Shop
+	export Mangoes
+	APple
+	export banana
+
+
+Housing
+
+	John
+	import {Mangoes} from "./Market/Deepak's"
+	import {Banana} from "./market/Ram's"
+	
+	
+Folder
+
+	import
+	
+	export
+
+
+
+../../English/Batch003/RunningNotes/demo
+
+Mode of writing the program
+
+
+
+	Notepad
+
+
+
+Assignment
+	1. create a file InterViewProcess.ts
+		below files need to be exported
+		a. interviewee function  -> 1 parameter
+		b. interviewer function  -> 1 parameter
+		c. both combination function  -> 2 parameters
+
+
+	2. create another file interviewDay
+		import
+		just call the functions and give the parameters
+		run the code
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

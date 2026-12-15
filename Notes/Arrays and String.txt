@@ -1,0 +1,62 @@
+
+
+Agenda
+	1. Arrays
+		1   2   3    4   5   6      length
+let a:number[]=[10, 20, 304, 4, 423, 4523]  data
+
+		0   1   2    3	4    5      position of index
+
+
+		10 20 304 4 423 4523 
+		a. can hold multiple set of data at a time
+		b. follows indexes
+		c. allows duplicates 
+		d. have length
+let n:number=10
+let arr1:number[]  =[10,20,132,312]
+
+let arr:number[]=new Array<number>()
+
+
+let arr2:number[]= []
+
+
+arrays with loops
+add 1-100 numbers into the arr2
+let arr2:number[]= []
+console.log(arr2)
+arr2.push(1)
+arr2.push(2)
+console.log(arr2)
+
+for(let i=1;i<=100;i++)
+{
+arr2.push(i)
+}
+
+for each loop
+
+add 1-100 numbers in an array
+
+create 2 arrays
+	odd
+	even
+
+odd numbers to odd array
+even numbers to even array
+
+print all the odd and even arrays
+
+
+
+
+
+
+
+
+
+
+
+
+	2. String

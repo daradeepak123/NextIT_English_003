@@ -1,0 +1,12 @@
+
+
+Agenda
+	1. pw Testcase
+	2. await
+	3. sync
+	4. async
+
+
+abc():string
+
+async(): promise<string>

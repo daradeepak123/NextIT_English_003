@@ -1,0 +1,68 @@
+
+
+Agenda
+	1. variables
+	2. datatypes
+
+variables ate nothing but containers 
+	stores the data
+
+datatypes 	
+
+	let varName:<DataType>=value
+
+			a. string
+				let str:string="hello"
+
+			b. number  -> anu number 0.001 1 0 -100
+				let num:number=1000
+			c. Boolean
+				let flag:boolean=true
+studentAge
+
+
+
+			d. any
+			e. union
+			f. undefined
+			g. any
+			h. null
+			i. array
+			j. object
+			k. interface
+
+
+
+
+
+
+let const var
+
+	let 
+
+function printStringData(par:string){
+str:string=par
+console.log(str)
+}
+
+printStringData("hello")
+
+
+
+
+Assignment
+	1. Add 2 numbers
+	2. Welcome a member who comes to party
+	3. Check the current status of a person to the org
+
+
+
+
+
+
+
+
+
+
+
+

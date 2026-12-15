@@ -1,0 +1,41 @@
+
+
+Agenda
+	1. OOPs concepts
+		a. class
+		b. method/function
+			types of functions
+			named
+			sync async
+		c. object
+		d. inheritance 
+			1. single 
+			2. multi level
+			3. hierarchical
+			4. hybrid
+
+		e. polymorphism
+			methods
+		f. abstractions
+		g. encapsulation
+			access modifiers for the members
+ access modifiers
+
+
+		public
+		protected
+		private
+
+	
+	3 year old child
+	young girl
+	young boy
+
+
+
+
+
+
+
+
+

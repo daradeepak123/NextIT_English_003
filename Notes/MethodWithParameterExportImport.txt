@@ -1,0 +1,88 @@
+Recap
+	1. Demo
+
+
+	2. Method/Functions
+
+Agenda
+	1. Method with Parameter
+	2. Export import
+	3. Data types and variables
+
+
+Function is nothing but block of code
+
+when we call that block they come and get exeduted 
+
+function <FunctionName>(){
+block of code
+}
+
+function abc(){
+console.log("Hello")
+
+}
+
+abc()
+
+
+fileManagementSsystem
+
+
+Method with parameter
+
+	
+	Management gave task 
+		1. Welcome student with name
+		2. Set some instructions
+		3. TechStack
+
+		Function
+			parameter
+
+		
+
+Payment 
+	Adm fee  is fixed for all 2000
+	course fee  1000  2 3  15000
+
+
+
+Market
+	deepak
+	 export apples
+
+colony
+	abc
+	 import {apples} from "../market/deepak"
+	
+	asd
+			
+		
+	xyz
+	
+	import {apples} from "../market/deepak"
+
+
+
+function wel(name:string)
+{
+	console.log("hello "+name+", welcome to NextIT" )
+}
+
+wel("STU1")
+wel("STU2")
+wel("STU3")
+wel("STU4")
+
+
+
+
+
+
+
+
+
+
+
+

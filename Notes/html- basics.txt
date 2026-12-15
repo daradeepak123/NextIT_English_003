@@ -1,0 +1,54 @@
+
+
+Agenda
+	1. html
+
+		a. tags
+		b. attributes
+		c. values
+		d. relations
+	
+
+
+	2. playwright Set up
+
+
+		a. node
+		b. vs code
+
+		npm init playwright@latest
+
+
+node module
+	libraries 
+tests
+	spec.ts files
+		which are our test cases
+package.json
+	maintain libraries
+pwConfig
+	sets up configurations
+
+		
+
+
+<html>
+	<head>
+		<div></div>	
+	</head>
+	<body></body>	
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,26 @@
+
+
+Agenda
+	1. DW
+	2. text
+	3. button
+	4. dw
+		WebTables
+	5. link
+	6. checkbox
+	7. radio button
+	8. drag and drop
+	9. double click
+	10. hover
+	11. upload
+	12. screenshot
+	13. video recording
+	14. alerts
+	15. switch tabs
+	16. multiple webelements
+
+functional flows
+
+
+FW
+

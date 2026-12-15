@@ -1,0 +1,86 @@
+
+Agenda
+	1. Methods/functions
+	2. class
+
+
+file
+
+class
+		
+
+
+
+
+
+
+function abc()
+{
+statements
+}
+
+abc()
+
+
+sample.ts
+
+Function funNAme()
+{
+
+}
+
+funNAme()
+creating Object
+samMet()
+
+class abc{
+	samMet(){  }
+}
+
+function xyz(){}
+class ABC{
+
+100ds of methods
+
+
+}
+
+
+parameters
+
+
+
+
+
+function
+class
+	method
+
+sam.js
+
+
+function abc(){
+console.log("Hello world")
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

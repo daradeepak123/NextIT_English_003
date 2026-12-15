@@ -1,0 +1,54 @@
+
+
+Agenda
+	1. Introduction 
+	2. What is testing 
+		1. smoke 
+		2. FUnction
+		3. re
+		4. sanity
+		5. regression
+		6. system
+		7. integration
+	3. Automation Testing
+
+		1. Cypress
+		2. Tosca
+		3. Playwright
+		4. Selenium
+			
+		5. protractor
+		6. QTP  -> HP tool
+
+		
+
+
+
+	4. Plan / road map to turn our career
+
+
+Scared with code
+
+	
+Father said I will get you bicycle if you get more than 500 marks
+
+marks =501
+if(marks>500)
+{
+	you will get a bicycle
+}
+
+
+
+
+Java
+C#
+JavaScript
+	TypeScript
+
+
+
+
+
+
+

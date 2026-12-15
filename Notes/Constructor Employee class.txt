@@ -1,0 +1,69 @@
+Re-cap
+	1. Class
+	2. static
+	3. non static
+	4. object 
+
+class ABC{
+
+constructor()
+{
+console.log("this is a constructor")
+}
+
+static a:number=100
+b:string="Hello"
+xyz()
+{
+}
+
+}
+
+
+console.log(ABC.a)
+let obj : ABC   =   new ABC()
+obj.xyz()
+
+
+abc():void
+{
+
+}
+
+abc()
+
+Agenda
+	1. Constructor
+
+		a. constructor looks like a method
+		b. no concept of return type
+		c. Constructor can have parameter
+		d. constructor cannot be called
+		e. default constructor
+		f. constructors are invoked - but not called
+
+
+
+
+		
+
+
+// no consttr
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

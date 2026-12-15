@@ -1,0 +1,68 @@
+
+
+Agenda
+	1. Data types
+
+	
+
+		let <varName>:DataType=<Value>
+
+
+let classesHappened:number="10"
+
+let className:string="Batch003_Playwright"
+
+let studentStatus:boolean= true
+ 
+numeric alphabets special chars
+
+			a. string
+			b. number  -> anu number 0.001 1 0 -100
+			c. Boolean
+			d. any
+			e. union
+			f. undefined
+			g. any
+			h. null
+			i. array
+			j. object
+			k. interface
+
+let xyz = 500   -> datatype is missing
+
+
+
+JavaScript
+	 let xyz = 500
+
+	xyz="hello"
+
+typescript
+	let xyz = 500
+
+
+let classesHappened:number="10"
+
+let className:string="Batch003_Playwright"
+
+let studentStatus:boolean= true
+
+
+Website
+Directions
+Save
+Share
+Call
+Open · Closes 9 pm
+Diwali might affect these hours
+
+Services: Manual Testing Training in Hyderabad, Cyber Security Training in Hyderabad, Data Science training in Hyderabad, Data Analytics Training in Hyderabad, best selenium training in Hyderabad, Best Tosca Training in Hyderabad, Best API Testing Training in Hyderabad, Best Performance Testing Training in Hyderabad, Python Full Stack Training in Hyderabad, AWS DevOps Training in Hyderabad, ServiceNow Training in Hyderabad, Power apps Training in Hyderabad, Devops with Multi Cloud Training, Azure Data Engneering Training in Hyderabad, Snowflake Training in Hyderabad, GGCP Data Engineer Training in Hyderabad, Cypress Training in Hyderabad and Playwright Automation Training in Hyderabad
+6th floor, Nilgiri Block, ADITYA ENCLAVE, 604/B, Kumar Basti, Ameerpet, Hyderabad, Telangana 500038
+
+6th floor, Nilgiri Block, ADITYA ENCLAVE, 604/B, Kumar Basti, Ameerpet, Hyderabad, Telangana 500038
+
+
+
+
+
+		 

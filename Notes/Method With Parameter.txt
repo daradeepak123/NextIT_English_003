@@ -1,0 +1,140 @@
+
+
+Recap:
+
+	1. Intro
+	2. Manual
+		Regression
+	3. Automation
+		Playwright 
+
+
+Java javaScript TS PY
+
+javaScript TS
+
+Installations 
+	Node
+	VS code
+
+
+	set up
+
+Functions/Methods
+
+
+is nothing but a block of code will come and get executed when ever we call them
+
+
+
+
+tasks
+	Management gave me a task to welcome all the students
+
+console.log("Welcome stu1")
+ console.log("Class will get started by 9AM")
+    TechStack()
+    console.log("Class will end started by 10AM")
+    console.log("---------------------------------")
+console.log("Welcome stu1")
+ console.log("Class will get started by 9AM")
+    TechStack()
+    console.log("Class will end started by 10AM")
+    console.log("---------------------------------")
+console.log("Welcome stu1")
+ console.log("Class will get started by 9AM")
+    TechStack()
+    console.log("Class will end started by 10AM")
+    console.log("---------------------------------")
+console.log("Welcome stu1")
+ console.log("Class will get started by 9AM")
+    TechStack()
+    console.log("Class will end started by 10AM")
+    console.log("---------------------------------")
+console.log("Welcome stu1")
+ console.log("Class will get started by 9AM")
+    TechStack()
+    console.log("Class will end started by 10AM")
+    console.log("---------------------------------")
+console.log("Welcome stun")
+ console.log("Class will get started by 9AM")
+    TechStack()
+    console.log("Class will end started by 10AM")
+    console.log("---------------------------------")
+
+
+
+
+
+
+Agenda
+	1. Method with parameter
+
+
+
+
+
+function sayHi(name:string)
+{
+console.log("Hello "+name+", welcome to the function")
+console.log("Please find the dinner to the right")
+console.log("Thanks for coming")
+}
+
+sayHi("Ram")
+sayHi("Krish")
+sayHi("John")
+
+
+
+Mixer Grinder in Kitchen 
+
+
+blend 
+	
+
+
+
+Assignment
+	1. You are a HR
+		1. give some instruction for interviewer 
+		2. give some instruction for interviewee 
+		3. Combination of both give them
+
+
+
+function interviewProcess(interviewer:string,interviewee:string)
+{
+console.log("Hello " + interviewer +" please check "+ interviewee +"'s IDs")
+
+}
+
+
+interviewProcess("ram","krish")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

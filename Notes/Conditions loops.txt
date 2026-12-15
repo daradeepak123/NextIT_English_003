@@ -1,0 +1,163 @@
+
+
+Agenda
+	1. conditions
+		a. simple if
+		b. else if
+		c. ladder if
+		d. nested if
+
+
+
+	2. Loops
+		
+
+		a. simple for loop
+		b. while
+		c. do while loops
+		d. nested loop
+		e. for each loop
+
+
+conditions programs
+
+	5
+let num:number=5
+if(num%2==0)
+{
+console.log("Given number "+num+" is a even number")
+}
+else
+{
+console.log("Given number "+num+" is a odd number")
+}
+
+
+electricity billing program
+rural
+	units consumed from 0 - 200  2rs
+	units consomed from 200- 400 4rs
+	units consomed from 401- 700 6rs
+	units consomed from 701- 800 8rs
+	units consomed from 800 and above 10rs
+
+town
+	units consumed from 0 - 200  4rs
+	units consomed from 200- 400 8rs
+	units consomed from 401- 700 10rs
+	units consomed from 701- 800 12rs
+	units consomed from 800 and above 15rs
+
+
+
+urban
+
+	units consumed from 0 - 200  6rs
+	units consomed from 200- 400 9rs
+	units consomed from 401- 700 12rs
+	units consomed from 701- 800 15rs
+	units consomed from 800 and above 20rs
+
+
+let name:string="Ram"
+let lstMonthUnits:number=1000
+let curMonthUnits:number=1500
+let units=curMonthUnits-lstMonthUnits
+let billAmount:number=0
+
+if(units>0 && units <=200)
+{
+	billAmount=units*2
+}
+else if(units >200 && units <=400)
+{
+	billAmount=units*4
+}
+else if(units >400 && units <=700)
+{
+	billAmount=units*6
+}
+else if(units >700 && units <=800)
+{
+	billAmount=units*8
+}
+else if(units >800)
+{
+	billAmount=units*10
+}
+else
+{
+	console.log("give correct details and request employee to do survey")
+}
+
+
+console.log("Hello mr/ms" +name+", you need to pay "+ billAmount)
+
+
+
+Assignment
+	1. home/ comm /ind
+	2. calculate tax that you need to pay for government 
+		first 1200000 are free tax
+		from 1200000 to 2000000 you need to pay 20%
+		from 2000000 and above you need to pay 30% tax
+
+
+
+let day:string="xyz day"
+let time:number=7
+
+if(day=="monday")
+{
+console.log("Happy monday")
+if(time >5 && time <=12)
+{
+	console.log("GM")
+}
+else if(time >12 && time <5)
+{
+	console.log("G noon")
+}
+
+}
+else if(day=="tuesday")
+{
+
+}
+else if(day=="wednesday")
+{
+
+}
+else if(day=="thursday")
+{
+
+}
+else if(day=="friday")
+{
+
+}
+else if(day=="saturday")
+{
+
+}
+else if(day=="sunday")
+{
+
+}
+
+else
+{
+console.log("Please enter proper week ")
+}
+
+
+
+
+
+
+
+
+
+
+
+

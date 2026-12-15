@@ -1,0 +1,95 @@
+
+process.stdout.write("* ")
+Agenda
+	1. String
+		functions
+		print pattern
+		reverse
+		palindrome
+			mom   mom
+		caps to small
+		small to caps
+		count of string
+	2. OOPS
+		
+
+
+to store 1-100 numbers in an array
+
+let a:number[]=[]
+
+for(let i=1;i<=100;i++)
+{
+a.push(i)
+}
+
+print pattern
+
+	print string
+	vertical
+H
+e
+l
+l
+o
+	horizontal
+	reverse
+	
+	reverse vertical
+o
+l
+l
+e
+H
+	reverse horizontal
+olleH
+
+let str:string="Hello"
+
+
+console.log(str)
+
+let sentence:string="mom and dad are going to meet madam"
+let words:string[]=sentence.split(" ")
+
+for(let i=0;i<words.length;i++)
+{
+let str:String=words[i]
+let rev:string=""
+for(let j=0;j<str.lenght;j++)
+{
+rev=str.charAt(j)+rev
+}
+if(str==rev)
+{palindrome}
+else
+{not palindrome}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+let words:string[]=sentence.split(" ")
+
+for(let i=0;i<words.length;i++)
+{
+console.log(words[i])
+}
+
+
+
+
+
+
+
+
+

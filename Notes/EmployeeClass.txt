@@ -1,0 +1,193 @@
+
+
+Agenda
+	1. Create employee class
+	2. Conditions   
+		a. simple if
+		b. else if
+		c. ladder if
+		d. Nested IF
+
+
+
+let age:number=10
+
+if(age>=18)   // true/false
+{
+	console.log("you can apply for license ")
+}
+else
+{
+	console.log("you cannot apply for license ")
+}
+
+
+let marks:number=450
+
+
+if(marks>=500)
+{
+	console.log("Get cycle")
+}
+else if(marks>=400)
+{
+	console.log("New dress")
+}
+else if(marks>=300)
+{
+	console.log("outing")
+}
+else
+{
+	console.log("Send you as daily wager")
+}
+
+
+let jobPosting:string="hyderabad"
+
+if(jobPosting=="Pune")
+{
+	console.log("you can explore lonavala")
+
+	console.log("Hill stations")
+}
+else if(jobPosting=="Hyderabad")
+{
+	console.log("Charminar golkinda some places")
+}
+else if(jobPosting=="Chennai")
+{
+	console.log("beaches")
+}
+else
+{
+choose only chennai hyderabad 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+		we will come to know which should be 
+		static
+		Non static
+		parameters
+		Constructors
+
+
+Management gave task to collect all the employee details
+		print all the details of employee
+
+
+class Employee{
+	empID:number
+	emaName:string
+	empEmail:string
+	empDesig:String
+	empSalary:number
+	empAge:number
+	empGender:string
+	empAddress:string
+	empPHno:string
+	empStatus:boolean
+	static company:string="Infosys"
+	trainingInstuite:string
+}
+
+let emp1: Employee = new Employee();
+
+emp1.empID = 001;
+emp1.empName = "Ram";
+emp1.empEmail = "Ram@infosys.com";
+emp1.empDesig = "Test";
+emp1.empSalary = 100000;
+emp1.empAge = 25;
+emp1.empGender = "male";
+emp1.empAddress = "Hyderabad";
+emp1.empPHno = "9999999999";
+emp1.Status = true;
+emp1.trainingInstuite = "NextIT";
+
+// Printing Employee 1 Details
+console.log("Employee ID is " + emp1.empID);
+console.log("Employee Name is " + emp1.empName);
+console.log("Employee Email is " + emp1.empEmail);
+console.log("Employee Designation is " + emp1.empDesig);
+console.log("Employee Salary is " + emp1.empSalary);
+console.log("Employee Age is " + emp1.empAge);
+console.log("Employee Gender is " + emp1.empGender);
+console.log("Employee Address is " + emp1.empAddress);
+console.log("Employee Phone Number is " + emp1.empPHno);
+console.log("Employee Status is " + emp1.Status);
+console.log("Employee Training Institute is " + emp1.trainingInstuite);
+
+
+let emp2: Employee = new Employee();
+
+emp2.empID = 002;
+emp2.empName = "Krish";
+emp2.empEmail = "Ram@infosys.com";
+emp2.empDesig = "Test";
+emp2.empSalary = 150000;
+emp2.empAge = 28;
+emp2.empGender = "male";
+emp2.empAddress = "Hyderabad";
+emp2.empPHno = "9999999999";
+emp2.Status = true;
+emp2.trainingInstuite = "NextIT";
+
+// Printing Employee 2 Details
+console.log("Employee ID is " + emp2.empID);
+console.log("Employee Name is " + emp2.empName);
+console.log("Employee Email is " + emp2.empEmail);
+console.log("Employee Designation is " + emp2.empDesig);
+console.log("Employee Salary is " + emp2.empSalary);
+console.log("Employee Age is " + emp2.empAge);
+console.log("Employee Gender is " + emp2.empGender);
+console.log("Employee Address is " + emp2.empAddress);
+console.log("Employee Phone Number is " + emp2.empPHno);
+console.log("Employee Status is " + emp2.Status);
+console.log("Employee Training Institute is " + emp2.trainingInstuite);
+
+
+
+
+
+Assignment
+	1. Use interface as data management
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,57 @@
+
+Agenda
+	1. git version control system and GitHub
+	2. version
+	3. login
+	4. Branch
+	5. clone	
+
+
+repository 
+
+	local
+		1 dev code
+		2.dev code
+			
+	remote
+		
+
+installations
+	
+	git
+
+
+
+
+
+first version of WA
+	send message and receive message
+	
+
+	add emoji
+
+	add calling
+
+
+	add status
+
+	add video calling
+		
+
+
+Commands
+
+	1. git init 
+	2. git add *
+	3. git commit -m "message"	
+		create a remote repo
+		get that in sync
+		and push 
+		Lead will do it for one time
+	4. git push origin -u <branch name>
+
+
+
+
+
+

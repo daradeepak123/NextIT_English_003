@@ -1,0 +1,87 @@
+
+
+Agenda
+	1. xpath	
+		a. tag
+			//tag
+
+
+		b. tag and attribute
+			//tag[@attribute='value']
+		c. tag and mul attributes
+			//tag[@att1='value' and @attr2='value']
+	
+			or
+			and
+		d. text methods
+			are methods
+	
+			plain text
+			//tagName[text()='complete value of text']
+		
+			contains text
+			
+		//tagName[contains(text(),'containing value of text')]
+
+			starts-with
+//tagName[starts-with(text(),'start value of text')]
+
+
+
+apple  app  le  apple	
+			
+
+
+
+		e. relations
+			child
+			parent
+			siblings
+			following
+			preceding
+
+
+<jagan id="ex-cm">
+		<varsha></varsha>
+</jagan>
+//jagan[@id='ex-cm']/child::varsha
+
+
+//venkat[@id='abc']//RamCharan[1]
+<Venkat id='abc'>
+	<chiru>
+		<aa>
+			<RamCharan></RamCharan>
+		</aa>
+	</chiru>
+	<nagBabu>
+		<RamCharan></RamCharan>
+	</nagBabu>
+	<pavan id="ps"></pavan>
+</venkat>
+//chiru[@id='ms']/parent::Venkat
+//pavan[@id='ps']/parent::Venkat
+
+
+
+ 
+
+//input[@name='abc' and @type='xyz2' and @value='asd4']
+
+<input name="abc" type="xyz2" value="asd4"></input>
+<input name="abc" type="xyz2" value="asd1"></input>
+<input name="abc2" type="xyz1" value="asd2"></input>
+<input name="abc1" type="xyz1" value="asd2"></input>
+<input name="abc3" type="xyz2" value="asd3"></input>
+<input name="abc1" type="xyz3" value="asd3"></input>
+<input name="abc2" type="xyz3" value="asd3"></input>
+
+
+
+let a:number=""
+
+
+
+
+
+

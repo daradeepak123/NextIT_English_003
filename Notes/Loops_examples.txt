@@ -1,0 +1,163 @@
+
+
+Agenda
+	1. Loops
+		a. prime numbers
+
+			5
+
+let num:number=5
+let flag:boolean=true
+
+for(let i:number=2;i<num;i++)
+{
+	if(num%i==0)
+	{
+		flag=false	
+	}
+}
+
+if(flag)
+{
+console.log("Given number is prime number ")
+}
+else
+{
+console.log("given number is not a prime number")
+}
+
+
+
+
+		b. infinity loop
+
+
+			for(let i=1;i<=10;i--)
+			{
+				console.log(i)
+			}
+
+
+
+
+
+
+		c. break
+		d. continue
+		
+	2. while
+		
+		ini
+		while(true/false)
+		{
+			inc/dec	
+		}
+
+
+
+		let i:number=1
+		while(i>=10)
+		{
+		console.log(i)
+		i++				
+		}
+
+
+
+
+
+
+
+
+	3. do while
+
+		min 1 time i will allow inside the loop
+
+		let i=1
+		do
+		{
+		console.log(i)
+		i++	
+		}while(i<10)
+
+		
+
+
+
+
+
+
+
+	4. nested
+		let oCount:number=0
+		let iCount:number=0
+		
+		for(let i:number=1;i<=10;i++)
+		{
+			oCount++
+			for(let j:number=1;j<=10;j++)
+			{	
+				iCount++
+			}
+
+
+		}
+
+
+		console.log(iCount)
+		console.log(oCount)
+
+
+		tables
+
+			1-10
+
+
+		Print * patterns
+
+
+
+* * * * *
+* * * *
+* * *
+* *
+*
+
+let starNum:number=5
+for(let i=1;i<=5;i++)
+{
+	console.log("* ")
+
+
+}
+
+
+
+
+
+
+
+	
+	5. Basics of array 
+
+
+	Assignment
+		1. All the examples need to work on 
+			while
+			do while
+
+		2. prime numbers will 100
+
+
+
+
+
+
+
+
+
+
+
+
+
+

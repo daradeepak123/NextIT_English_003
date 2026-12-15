@@ -1,0 +1,220 @@
+Re-cap:
+
+	1. class
+	2. Object
+	3. method
+	4. inheritance 
+	5. poly
+		overriding
+	6. access modifiers
+
+class ABC{
+public hello()
+{
+console.log("this is ABC class hello mrthod")
+}
+}
+
+class XYZ extends ABC{
+public hello()
+{
+console.log("THis is XYZ class")
+}
+public static hi()
+{
+console.log("This is hi method")
+}
+}
+
+let obj:XYZ=new XYZ()
+obj.hello()
+XYZ.hi()
+
+
+
+Agenda
+	1. Abstraction
+	2. Encapsulation
+
+
+Abstraction
+	1. abstract method
+	2. abstract class
+	3. interface
+	
+
+
+a method which don't have body and having abstract key word infornt of it we call abstract method
+
+public abc():void
+{
+console.log("this is abc method")
+}
+
+public abstract xyz():void
+
+class abstract ABC{
+to hold abstract method and non abstract method
+public abstract xyz():void
+}
+
+class XYZ{
+public abstract xyz():void // throw syntatical error
+
+}
+
+
+
+class abstract Car{
+public abstract fourWeels():void
+public abstract fourDoors():void
+public abstract windShield():void
+public abstract fiveOr7SeatingCapacity():void
+public seatbelt()
+{
+	console.log("Good standard")
+	console.log("Beep if no seat belt attached")
+}
+}
+
+
+class Maruthi extends Car
+{
+
+public fourWeels():void
+{
+	console.log("Basic standards")
+}
+public fourDoors():void
+{
+	console.log("Basic standards")
+
+}
+public windShield():void
+{
+	console.log("Basic standards")
+
+}
+public fiveOr7SeatingCapacity():void
+{
+	console.log(" conjusted ")
+
+}
+
+}
+
+
+class Audi extends Car
+{
+
+public fourWeels():void
+{
+	console.log("high standards")
+}
+public fourDoors():void
+{
+	console.log("high standards")
+
+}
+public windShield():void
+{
+	console.log("high standards")
+
+}
+public fiveOr7SeatingCapacity():void
+{
+	console.log(" comfortable ")
+
+}
+
+}
+
+
+
+Encapsulation
+	
+
+	private 3 year child
+		cannot cross home limit
+
+	public my access modifier
+
+
+
+class ABC
+{
+private num:number=500
+
+public num2:number=1000
+
+public generalMethod()
+{
+	console.log(this.num)	
+}
+
+
+}
+
+let obj:ABC=new ABC()
+obj.generalMethod()
+
+
+Bank
+class Bank
+{
+public name:string="Deepak"
+protected phNo:number=9999999999
+private balance:number=1000000
+
+public withDraw(amount:number)
+{
+	if(balance>amount)
+	{
+		balance=balance-amount
+
+		console.log("Please collect you amount "+ amount)
+		console.log("Your current balance is "+balance)
+	}
+	else
+	{
+		console.log(" insufficient balance ")
+	}
+	
+}
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

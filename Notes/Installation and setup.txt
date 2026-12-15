@@ -1,0 +1,65 @@
+Recap
+
+	1. Introduction
+	2. Manual
+	3. Automation tools
+	4. Road map
+
+
+
+Agenda
+	1. Installation
+		a. node
+		b. visual Studio
+
+
+Vs Code
+
+eclipse
+IntelliJ
+
+
+
+
+
+JDK
+	
+
+	2. SetUp
+		npm init
+		node .\src\firstProgram.js
+
+	
+	3. First program in JavaScript
+
+
+
+Management asked me to welcome all the students with the program.
+
+www.dev-abc.com
+www.test-abc.com
+
+
+
+
+
+Dev
+
+Test
+Test2
+stg
+pre-prod
+
+prod
+
+
+
+
+
+
+
+
+
+
+
+

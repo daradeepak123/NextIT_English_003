@@ -1,0 +1,123 @@
+
+
+Agenda
+	1. Loops
+		a. simple for loop
+		b. for each   (arrays)
+		c. while
+		d. do while
+		e. nested loops
+
+simple for loop
+		Task is to print 1-100000 numbers
+console.log(1)
+console.log(2)
+
+console.log(10)
+
+simple for loop
+	
+	for(initialization;condition;increment/decrement)
+	{
+		statements	
+	}
+
+	for(let i:number=1;i<100;i++)    // <100 
+	{
+		console.log(i)
+	}
+
+
+let a=1
+if(a<5)
+{
+console.log(a)
+}
+a++
+if(a<5)
+{
+console.log(a)
+}
+a++
+if(a<5)
+{
+console.log(a)
+}
+a++
+if(a<5)
+{
+console.log(a)
+}
+a++
+if(a<5)
+{
+console.log(a)
+}
+a++
+if(a<5)
+{
+console.log(a)
+}
+
+
+
+Wanted to check howmany odd and evens are there in 1-100 numbers and whar are there
+
+for(let i=1;i<=100;i++)
+{
+	if(i%2==0)
+	{
+		console.log("This is even number "+i)
+	}
+	else
+	{
+		console.log("This is odd number "+ i)
+	}
+
+}
+
+
+
+
+
+
+
+let a:number=100
+
+if(a<1000){ execute this statements}
+
+a++
+a--
+
+
+1*1=1
+1*2=2
+
+
+1*n=n
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

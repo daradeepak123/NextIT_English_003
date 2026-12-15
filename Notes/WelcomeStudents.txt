@@ -1,0 +1,75 @@
+Recap
+	
+
+
+Agenda
+	1. Welcome all the students
+
+Management gave me a task to Welcome students
+
+folder
+file
+
+welcomeStudentTasks
+	welcomeStudents.js
+
+1. Class will get started by 8
+2. class will get ended by 9
+
+
+
+Functions/methods
+
+
+Functions   is nothing but a body of code will come and get executed when ever it is called
+
+function setOfInstructionsForClass()
+{
+place to write the code
+
+
+n number of lines of code
+} 
+
+function deepak1()
+{
+place to write the code
+
+
+n number of lines of code
+} 
+
+function deepak3()
+{
+place to write the code
+
+
+n number of lines of code
+} 
+
+
+
+
+
+
+
+
+
+call carpenter
+
+
+
+call carpenter
+
+
+
+
+
+
+
+
+
+
+
+
+

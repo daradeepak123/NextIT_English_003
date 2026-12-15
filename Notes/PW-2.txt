@@ -1,0 +1,119 @@
+recap
+	1. JavaScript/ typescript
+	2. html
+	3. opening browser
+
+
+Agenda
+	1. Playwright open browser and load URL
+	2. Locators 
+		a. built in
+		b. css
+
+			identify with 
+			a. tag name
+			b. id
+
+			tag[attribute='value']
+
+
+			c. tag and attribute
+			d. tag and multiple attributes
+
+
+
+
+
+
+
+		c. xpath
+
+			1. absolute xpath 
+				/html/body/div[2]/div/div/h4
+
+
+			2. relative xpath  //
+
+				1. tag
+				2. tag and attribute
+				3. tag and multiple attributes
+				4. text methods
+				5. relations
+				6. * methods
+				
+
+
+
+come out of station
+		take left
+		drive 3 km
+		from the signal right 
+		4th left lane 
+		6th right
+		building 6th floor
+
+
+
+
+my current location
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+
+
+
+
+	
+
+steps
+	1. Open browser
+	2. load URL
+	3. Enter Uname
+	4. enter pwd
+	5. click login
+	6. validate logged in success
+
+
+
+
+
+<h3>Sign up</h3>
+<label>
+  <input type="checkbox" /> Subscribe
+</label>
+<br/>
+<button>Submit</button>
+
+page.getByLable('hello')
+
+
+<label>hello</label>
+
+
+
+
+page.getByrole(' sdfasfsd')
+
+
+page.locator('table[class="tablesorter"][id="table1"]')
+
+
+
+
+
+
+
+
+
+
