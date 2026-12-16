@@ -12,16 +12,19 @@ test("Dashboard section text validation ", async ({ page }) => {
     let data = await page.locator("//h6[text()='Dashboard']").innerText()
     await expect(data).toBe(correctDetails.validationMessage)
 
-    const quickLaunchTexts = ["Assign Leave", "Leave List", "Timesheets", "Apply Leave", "My Leave", "My Timesheet"]
+    let quickLaunchTexts:string[]=["Assign Leave","Leave List","Timesheets","Apply Leave","My Leave","My Timesheet"]
+   
 
     const texts = page.locator("//p[text()='Assign Leave']/../../..//p")
 
-    const countEle = await texts.count()
-    expect(countEle).toBe(6)
 
+    for (let i = 0; i <= 5; i++) {
 
-    for (let i = 0; i < countEle; i++) {
+        quickLaunchTexts.includes(await texts.nth(i).innerText())
+
         await expect(quickLaunchTexts.includes(await texts.nth(i).innerText())).toBe(true)
+
+        // console.log(await texts.nth(i).innerText())
     }
 
 

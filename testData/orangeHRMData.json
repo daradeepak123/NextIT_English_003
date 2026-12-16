@@ -1,0 +1,43 @@
+{
+  "app": {
+    "loginUrl": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"
+  },
+  "users": {
+    "valid": {
+      "username": "Admin",
+      "password": "admin123"
+    },
+    "invalid": {
+      "username": "Admin",
+      "password": "admin12"
+    }
+  },
+  "loginPage": {
+    "browserTitle": "OrangeHRM",
+    "heading": "Login",
+    "usernameLabel": "Username",
+    "passwordLabel": "Password",
+    "loginButton": "Login",
+    "invalidCredentialsMessage": "Invalid credentials"
+  },
+  "dashboardPage": {
+    "heading": "Dashboard",
+    "widgets": {
+      "timeAtWork": "Time at Work",
+      "myActions": "My Actions",
+      "quickLaunch": "Quick Launch"
+    },
+    "pimNavigationLink": "PIM"
+  },
+  "pimPage": {
+    "heading": "PIM",
+    "employeeInformationHeading": "Employee Information",
+    "employeeListLink": "Employee List",
+    "addEmployeeLink": "Add Employee",
+    "addButton": "Add",
+    "recordsFoundLabel": "Records Found",
+    "firstNameLabel": "First Name",
+    "lastNameLabel": "Last Name",
+    "saveButton": "Save"
+  }
+}

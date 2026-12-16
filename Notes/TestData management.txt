@@ -1,0 +1,46 @@
+
+
+Agenda
+	1. test data with interface
+	2. functional testcase
+
+
+interface LoginTest{
+	uName:string
+	pwd:string
+	validationMessage:string
+}
+
+
+const correctDetails:LoginTest={
+	uName: "Admin",
+	pwd: "admin123",
+	validationMessage: "Dashboard"
+}
+
+const incorrectDetailsPwd:LoginTest={
+	uName: "Admin",
+	pwd: "admin12",
+	validationMessage: "Invalid credentials"
+}
+const incorrectDetailsUname:LoginTest={
+	uName: "Admin",
+	pwd: "admin12",
+	validationMessage: "Invalid credentials"
+}
+
+
+Orange HRM
+
+	1. Open the URL
+	2. Send uname
+	3. send pwd
+	4. click btn
+	5. validate login success
+
+	1. Open the URL
+	2. Send incorrect uname
+	3. send pwd
+	4. click btn
+	5. validate login should not success
+
