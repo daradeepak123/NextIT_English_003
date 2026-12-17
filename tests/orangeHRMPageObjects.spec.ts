@@ -1,8 +1,8 @@
 import { expect, test } from '@playwright/test';
 import { Page } from '@playwright/test';
-import { DashboardPage } from '../pages/DashboardPage';
-import { LoginPage } from '../pages/LoginPage';
-import { PIMPage } from '../pages/PIMPage';
+import { DashboardPage } from '../src/pages/DashboardPage';
+import { LoginPage } from '../src/pages/LoginPage';
+import { PIMPage } from '../src/pages/PIMPage';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
@@ -22,6 +22,7 @@ interface OrangeHRMTestData {
   };
   dashboardPage: {
     heading: string;
+    quickLaunchItems: string[];
     widgets: {
       timeAtWork: string;
       myActions: string;
@@ -45,6 +46,7 @@ interface OrangeHRMTestData {
 const testData = JSON.parse(
   readFileSync(resolve(__dirname, '../testData/orangeHRMData.json'), 'utf8'),
 ) as OrangeHRMTestData;
+
 
 async function loginAsValidUser(page: Page): Promise<void> {
   const loginPage = new LoginPage(page);

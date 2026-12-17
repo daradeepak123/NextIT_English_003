@@ -22,6 +22,14 @@
   },
   "dashboardPage": {
     "heading": "Dashboard",
+    "quickLaunchItems": [
+      "Assign Leave",
+      "Leave List",
+      "Timesheets",
+      "Apply Leave",
+      "My Leave",
+      "My Timesheet"
+    ],
     "widgets": {
       "timeAtWork": "Time at Work",
       "myActions": "My Actions",
@@ -40,4 +48,5 @@
     "lastNameLabel": "Last Name",
     "saveButton": "Save"
   }
+
 }

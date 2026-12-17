@@ -1,5 +1,5 @@
 import { Locator, Page } from '@playwright/test';
-import { UIHelper } from '../src/Utils/UIHelper';
+import { UIHelper } from '../Utils/UIHelper';
 
 export class LoginPage {
   readonly heading: Locator;
