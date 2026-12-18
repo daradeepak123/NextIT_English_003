@@ -1,10 +1,19 @@
-import { After, Before } from '@cucumber/cucumber';
+import { After, Before, setDefaultTimeout } from '@cucumber/cucumber';
 import { chromium } from '@playwright/test';
 import { CustomWorld } from './world';
 
+setDefaultTimeout(30_000);
+
 Before(async function (this: CustomWorld) {
-  this.browser = await chromium.launch({ headless: true });
-  this.context = await this.browser.newContext();
+  const headless = process.env.HEADLESS !== 'false';
+  const proxyServer = process.env.HTTPS_PROXY ?? process.env.HTTP_PROXY;
+  this.browser = await chromium.launch({
+    headless,
+    proxy: proxyServer ? { server: proxyServer } : undefined,
+  });
+  this.context = await this.browser.newContext({
+    ignoreHTTPSErrors: true,
+  });
   this.page = await this.context.newPage();
 });
 

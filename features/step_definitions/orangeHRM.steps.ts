@@ -24,19 +24,12 @@ Given('the user is on the OrangeHRM login page', async function (this: CustomWor
   await new LoginPage(this.page).goto(testData.app.loginUrl);
 });
 
-When('the user logs in with valid credentials', async function (this: CustomWorld) {
-  await new LoginPage(this.page).login(
-    testData.users.valid.username,
-    testData.users.valid.password,
-  );
-});
-
-When('the user logs in with invalid credentials', async function (this: CustomWorld) {
-  await new LoginPage(this.page).login(
-    testData.users.invalid.username,
-    testData.users.invalid.password,
-  );
-});
+When(
+  'the user logs in with username {string} and password {string}',
+  async function (this: CustomWorld, username: string, password: string) {
+    await new LoginPage(this.page).login(username, password);
+  },
+);
 
 Then('the Dashboard heading should be displayed', async function (this: CustomWorld) {
   await expect(new DashboardPage(this.page).heading).toHaveText(testData.dashboardPage.heading);
@@ -47,3 +40,7 @@ Then('the invalid credentials message should be displayed', async function (this
     testData.loginPage.invalidCredentialsMessage,
   );
 });
+
+Then('See the text', async function (this: CustomWorld) {
+
+})

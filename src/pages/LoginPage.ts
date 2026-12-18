@@ -17,7 +17,10 @@ export class LoginPage {
   }
 
   async goto(loginUrl: string): Promise<void> {
-    await this.page.goto(loginUrl);
+    await this.page.goto(loginUrl, {
+      waitUntil: 'domcontentloaded',
+      timeout: 30_000,
+    });
   }
 
   async login(username: string, password: string): Promise<void> {
