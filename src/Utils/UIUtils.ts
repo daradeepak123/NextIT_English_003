@@ -32,3 +32,4 @@ export async function checkBoxInternet(ele: Locator)
         await ele.check()
     }
 }
+console.log()
